@@ -24,4 +24,3 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install torch numpy scikit-learn matplotlib
 
 The 18 trained checkpoints in `experiments/checkpoints/` are the exact networks we analyzed in the paper, so you don't need to retrain anything to reproduce the figures. The main analysis scripts (`pc_grid_analysis.py`, `followup_analyses.py`) regenerate every figure in seconds to a couple of minutes on CPU. To retrain from scratch, run the three `experiments/` sweep scripts in order.
-
